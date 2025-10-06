@@ -1,0 +1,27 @@
+header, .page-footer{
+    background-color: purple;
+}
+
+.header-text, .page-footer{
+    color: white;
+    text-align: center;
+}
+
+.article-title{
+    font-family: Arial; 
+    /* font-family lets us change font type */
+}
+
+.article-date{
+    font-style: italic;
+}
+
+.article-author, .article-date{
+    color: grey;
+}
+
+/* .page-footer, header{
+    background-color: purple;
+    text-align: center;
+    color: white;
+} */
